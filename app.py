@@ -107,6 +107,20 @@ st.markdown("<h1 style='text-align: center;'>✈️ Roam Beyond AI Card Finder</
 st.markdown("<p style='text-align: center; color: gray;'>Built by Roam Beyond — our AI analyzes 2,000+ travel patterns to find the exact card that funds your next trip.</p>", unsafe_allow_html=True)
 st.markdown("---")
 
+# ---------- How it works (trust section) ----------
+st.markdown("### ⚙️ How it works")
+c1, c2, c3 = st.columns(3)
+with c1:
+    st.markdown("**1. 📝 Tell us about you**")
+    st.caption("Your travel style, budget, and credit range — 4 quick inputs.")
+with c2:
+    st.markdown("**2. 🤖 AI matches you**")
+    st.caption("Our model compares 2,000+ real travel-spend patterns to find your best-fit card.")
+with c3:
+    st.markdown("**3. 🎁 Claim your bonus**")
+    st.caption("Get a tailored recommendation + the current sign-up offer, in one click.")
+st.markdown("---")
+
 # User Input Form
 with st.form("travel_optimizer_form"):
     col1, col2 = st.columns(2)
