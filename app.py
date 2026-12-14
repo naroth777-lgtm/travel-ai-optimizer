@@ -169,7 +169,10 @@ if submitted:
         """, 
         unsafe_allow_html=True
     )
-    # ---------- Travel Insurance recommendation (SafetyWing) ----------
+
+# ==========================================
+# 5. TRAVEL INSURANCE RECOMMENDATION (SafetyWing)
+# ==========================================
 st.markdown("---")
 st.markdown("#### 🛡️ Don't forget your travel insurance")
 st.markdown(
