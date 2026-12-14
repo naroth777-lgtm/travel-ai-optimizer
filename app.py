@@ -169,3 +169,16 @@ if submitted:
         """, 
         unsafe_allow_html=True
     )
+    # ---------- Travel Insurance recommendation (SafetyWing) ----------
+st.markdown("---")
+st.markdown("#### 🛡️ Don't forget your travel insurance")
+st.markdown(
+    "Your new card covers your **trip** — but not your **health abroad**. "
+    "Most Southeast Asia & Oceania travelers use **SafetyWing Nomad Insurance**: "
+    "flexible, pay-monthly, built for long stays and border-hopping."
+)
+st.link_button("🌐 See SafetyWing Nomad Insurance", "https://safetywing.com/nomad-insurance?referenceID=26657269&utm_source=26657269&utm_medium=Ambassador")
+st.caption(
+    "*Disclosure: Roam Beyond may earn a commission if you purchase through this "
+    "link, at no extra cost to you. This supports our free AI tools.*"
+)
