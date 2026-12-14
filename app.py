@@ -103,8 +103,8 @@ AFFILIATE_LINKS = {
 # ==========================================
 st.set_page_config(page_title="AI Travel Finance Optimizer", page_icon="✈️", layout="centered")
 
-st.markdown("<h1 style='text-align: center;'>✈️ AI Travel Finance Optimizer</h1>", unsafe_allow_html=True)
-st.markdown("<p style='text-align: center; color: gray;'>Our Machine Learning model analyzes 2,000+ travel spending patterns to find the exact credit card that will fund your next trip.</p>", unsafe_allow_html=True)
+st.markdown("<h1 style='text-align: center;'>✈️ Roam Beyond AI Card Finder</h1>", unsafe_allow_html=True)
+st.markdown("<p style='text-align: center; color: gray;'>Built by Roam Beyond — our AI analyzes 2,000+ travel patterns to find the exact card that funds your next trip.</p>", unsafe_allow_html=True)
 st.markdown("---")
 
 # User Input Form
